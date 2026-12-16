@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Raushan 👋</h1>
+<h1 align="center">Hi, I'm Raushan Singh 👋</h1>
 
 <p align="center">
   <b>Senior Software Engineer · Real-Time Distributed Systems &amp; Applied AI</b><br>
-  <sub>📍 Bengaluru, India &nbsp;·&nbsp; 🎓 IIIT Una &nbsp;·&nbsp; ⚡ 8 years shipping production systems</sub>
+  <sub>📍 Bengaluru, India &nbsp;·&nbsp; 🎓 IIIT Una &nbsp;·&nbsp; ⚡ 8+ years shipping production systems</sub>
 </p>
 
 <p align="center">
@@ -14,10 +14,11 @@
 ---
 
 > I build **low-latency, high-throughput distributed systems** — real-time messaging infrastructure,
-> event-driven microservices, and the platform plumbing underneath them. Eight years across
-> **Oracle**, **PayPal**, and **Otis**, most recently architecting notification microservices serving
-> **400K+ daily requests** under strict SLAs. Lately: agentic AI tooling — RAG, vector DBs, and MCP
-> pointed at real operational problems.
+> event-driven microservices, and the platform plumbing underneath them. 8+ years across
+> **Yahoo**, **Oracle**, **PayPal**, and **Otis**. Today I work on **Yahoo Calendar's** next-generation
+> backend (Java 21 · Cloud Spanner · GKE), owning CalDAV and RSVP; before that, notification
+> microservices at Oracle serving **400K+ daily requests** against p99 latency targets.
+> Lately: agentic AI tooling — RAG, vector DBs, and MCP pointed at real operational problems.
 
 <p align="center"><b><i>"Learn fast &amp;&amp; Build fast !!"</i></b></p>
 
@@ -25,8 +26,11 @@
 
 ## 🌍 Open Source
 
-**[cline/cline](https://github.com/cline/cline)** — the leading open-source AI coding agent (**59K+ ⭐ · 6K+ forks**)
-Active contributor since Feb 2026 with **12 merged pull requests**: prompt history navigation, Gemini 3.1 Pro model support, i18n fixes for non-Latin filenames, CLI formatting, and cross-platform notification fixes.
+**[pingcap/tidb](https://github.com/pingcap/tidb)** — distributed SQL database (**40K+ ⭐**)
+In review: SQL parser support for [`CREATE VIEW IF NOT EXISTS`](https://github.com/pingcap/tidb/pull/74652) and [`GROUP BY ROLLUP (...)`](https://github.com/pingcap/tidb/pull/74835).
+
+**[cline/cline](https://github.com/cline/cline)** — open-source AI coding agent (**72K+ ⭐**)
+12 pull requests submitted, **2 merged**: [path containment via `isLocatedInPath()` instead of `string.includes()`](https://github.com/cline/cline/pull/9519) and [commit messages generated from staged changes only](https://github.com/cline/cline/pull/9529). Other proposals covered prompt-history navigation, Gemini 3.1 Pro support and non-Latin filenames.
 
 ---
 
@@ -34,9 +38,10 @@ Active contributor since Feb 2026 with **12 merged pull requests**: prompt histo
 
 | Company | Role | Location | Period |
 | :---: | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/oracle-chip.png" alt="Oracle" height="28"> | Senior Software Engineer | Bengaluru | **May 2024 – Apr 2026** |
-| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/paypal-chip.png" alt="PayPal" height="28"> | Software Development Engineer II | Chennai | Jun 2021 – May 2024 |
-| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/otis-chip.png" alt="Otis Elevator (United Technologies)" height="28"> | Software Development Engineer I | Hyderabad | Jul 2018 – Jun 2021 |
+| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/yahoo-chip.png" alt="Yahoo" height="28"> | Senior Software Development Engineer — Calendar Backend | Bengaluru | **Aug 2026 – Present** |
+| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/oracle-chip.png" alt="Oracle" height="28"> | Senior Member of Technical Staff | Bengaluru | May 2024 – Apr 2026 |
+| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/paypal-chip.png" alt="PayPal" height="28"> | Software Engineer 2 | Chennai | Jun 2021 – May 2024 |
+| <img src="https://raw.githubusercontent.com/CodeForContribute/CodeForContribute/develop/assets/logos/otis-chip.png" alt="Otis Elevator (United Technologies)" height="28"> | Engineer | Hyderabad | Jul 2018 – May 2021 |
 
 ---
 
@@ -65,12 +70,12 @@ Active contributor since Feb 2026 with **12 merged pull requests**: prompt histo
 | Area | What I work with |
 | :--- | :--- |
 | **Languages** | Java, Python, TypeScript/JavaScript, Go, SQL, Bash, C++ |
-| **Backend** | Spring Boot, Spring Security, Helidon, JAX-RS, Hibernate/JPA, REST, gRPC, WebSocket/SSE, OAuth 2.0/JWT, JUnit/Mockito |
+| **Backend** | CalDAV/iCalendar, Spring Boot, Spring Security, Helidon, JAX-RS, Hibernate/JPA, REST, gRPC, WebSocket/SSE, OAuth 2.0/JWT, JUnit/Mockito |
 | **Concurrency & Perf** | Java concurrency (ExecutorService, CompletableFuture), JVM tuning, connection pooling, low-latency architecture, thread safety |
 | **Messaging & Streaming** | Apache Kafka, Redis Pub/Sub, Server-Sent Events, WebSocket, MQTT, ZeroMQ, Spark, Airflow |
 | **Cloud & DevOps** | OCI, GCP, Azure, AWS, Kubernetes, Docker, Helm, Jenkins CI/CD, Linux, Maven/Gradle |
 | **Observability** | OpenTelemetry, Prometheus, Grafana, Splunk/ELK, distributed tracing |
-| **Data & Caching** | Oracle DB, PostgreSQL, MongoDB, Elasticsearch, BigQuery, Redis/Valkey, Qdrant |
+| **Data & Caching** | Cloud Spanner, Oracle DB, PostgreSQL, MongoDB, Elasticsearch, BigQuery, Redis/Valkey, Qdrant |
 | **AI / ML** | RAG pipelines, vector databases, Model Context Protocol (MCP), LangGraph, LLM agents, GNNs, Tensor Networks |
 
 ---
@@ -79,14 +84,15 @@ Active contributor since Feb 2026 with **12 merged pull requests**: prompt histo
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| **[notification-fanout](https://github.com/CodeForContribute/notification-fanout)** | Durable event ingestion → filter matching → HMAC-signed webhook fan-out, with full-jitter retries, dead-lettering and a per-attempt audit trail. Postgres is the source of truth; losing Redis delays delivery but never drops an event | Java 21 · Spring Boot · Postgres · Redis Streams |
+| **[vriddhi](https://github.com/CodeForContribute/vriddhi)** | Portfolio optimisation for Indian investors with tensor networks (Matrix Product States) — tax-aware rebalancing (STCG/LTCG), risk analytics, broker sync | Python · FastAPI · Postgres · Next.js · K8s |
 | **[oncall-agent](https://github.com/CodeForContribute/oncall-agent)** | Agentic on-call resolution — Slack bot with a ReAct tool loop over RAG, MCP (Jira/Confluence, Grafana) and code search, with confidence-gated escalation | Python · LangGraph · Qdrant |
-| **[flowforge](https://github.com/CodeForContribute/flowforge)** | Automates the SDLC with AI agents — creates branches, writes code, raises PRs, handles review comments, auto-merges | TypeScript |
-| **[pr-review-agentic-workflow](https://github.com/CodeForContribute/pr-review-agentic-workflow)** | Autonomous multi-agent code review system | Python · LangGraph |
-| **[bitcoin_fraud_detection](https://github.com/CodeForContribute/bitcoin_fraud_detection)** | Graph Neural Networks + ensembles detecting illicit Bitcoin transactions on the Elliptic dataset | Python · PyTorch Geometric |
+| **[saathi](https://github.com/CodeForContribute/saathi)** | Menu-bar AI companion with persistent local memory: SQLite FTS5 with Devanagari-aware search, and cloud/private memory split at the file boundary | TypeScript · Electron · Claude API |
+| **[mcp-servers](https://github.com/CodeForContribute/mcp-servers)** | Model Context Protocol servers for WhatsApp, Instagram and LinkedIn, sharing one CLI harness and a single-writer session lock | Node.js · MCP |
 | **[hld-handbook](https://github.com/CodeForContribute/hld-handbook)** | A blueprint for designing systems at scale — 19 concepts, 15 case studies, interactive diagrams | Next.js · Excalidraw |
 | **[tinyurl](https://github.com/CodeForContribute/tinyurl)** | URL shortener running in production on DigitalOcean App Platform | FastAPI · Postgres |
-| **[poultry-platform](https://github.com/CodeForContribute/poultry-platform)** | B2B marketplace — orders, payments, settlements, delivery tracking | Java |
-| **[flowly](https://github.com/CodeForContribute/flowly)** | Productivity app: tasks, attendance, trip planning | React · Firebase |
+| **[flowforge](https://github.com/CodeForContribute/flowforge)** | Automates the SDLC with AI agents — creates branches, writes code, raises PRs, handles review comments | TypeScript · Next.js · Prisma |
+| **[poultry-platform](https://github.com/CodeForContribute/poultry-platform)** | B2B marketplace — orders, payments, settlements, delivery tracking; web, Android and iOS clients | Java · Spring Boot · Kotlin · Swift |
 
 📚 Open study notes: **[java-revision](https://github.com/CodeForContribute/java-revision)** · **[springboot-revision](https://github.com/CodeForContribute/springboot-revision)** · **[go-learning](https://github.com/CodeForContribute/go-learning)** · **[LLD-Preparations](https://github.com/CodeForContribute/LLD-Preparations)** · **[Algos-DataStructures](https://github.com/CodeForContribute/Algos-DataStructures)**
 
@@ -103,7 +109,7 @@ Active contributor since Feb 2026 with **12 merged pull requests**: prompt histo
 
 ## 🏆 Beyond the Code
 
-- **Awards** — Spot Award, PayPal (2023) · TITAN Award, Otis (2020) · POB Award, Otis (2019)
+- **Awards** — 2× Yahoo Shoutout (2026) · Spot Award, PayPal (2023) · TITAN Award, Otis (2020) · POB Award, Otis (2019)
 - **Competitive programming** — 500+ LeetCode problems · HackerRank 5★ in Java &amp; Python
 - **Mentoring** — junior SDEs and interns on TDD, coding standards, and architectural patterns; primary reviewer on 200+ PRs
 - **Education** — B.Tech, Electronics &amp; Communication Engineering, **IIIT Una** (2014–2018)
@@ -125,7 +131,7 @@ Active contributor since Feb 2026 with **12 merged pull requests**: prompt histo
 <br>
 
 - 🔬 Fascinated by AI agents and how they reshape software workflows
-- 📈 167+ public repos — I build to learn, and learn by building
+- 📈 I build to learn, and learn by building — most of it is public
 - 🇮🇳 Building for India first: payments, verification, and marketplace infrastructure
 - ☕ Powered by mass amounts of chai and curiosity
 - 🌏 Based in Bengaluru, building for the world
