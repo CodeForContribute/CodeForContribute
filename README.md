@@ -10,11 +10,18 @@
   <a href="mailto:ping.raushan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build low-latency, high-throughput backends, and lately the AI tooling that runs alongside them.
-8+ years across **Yahoo**, **Oracle**, **PayPal** and **Otis**.
+I'm a backend engineer drawn to the unglamorous parts of systems: query parsers, protocol edge cases,
+retries, and the bug that only shows up under load. I've spent 8+ years building distributed systems in
+Java and Python, and more recently Go, and I'm now putting that experience into open source.
 
-- **Now:** Yahoo Calendar's next-generation backend (Java 21 · Cloud Spanner · GKE). I own CalDAV and RSVP and took RSVP success from 94.0% to 98.5%.
-- **Before:** notification microservices at Oracle (400K+ requests/day, 40% lower latency) and data lineage at PayPal.
+**What I'm excited about**
+
+- **Databases & SQL engines**: how parsers, planners and storage fit together
+- **AI developer tools**: coding agents and MCP, and making them reliable enough to trust
+- **Distributed systems**: delivery guarantees, idempotency and failing gracefully
+
+**How I contribute:** small, focused PRs with tests, a clear reproduction before a fix, and docs left
+better than I found them. If you maintain something in these areas, I'm happy to pick up issues.
 
 ### Featured work
 
