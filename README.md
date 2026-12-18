@@ -1,7 +1,7 @@
 <h2 align="center">Hi, I'm Raushan Singh 👋</h2>
 
 <p align="center">
-  <b>Senior Software Engineer @ Yahoo</b> · distributed systems &amp; applied AI · Bengaluru
+  <b>Backend engineer</b> · databases · distributed systems · AI developer tools · Bengaluru
 </p>
 
 <p align="center">
