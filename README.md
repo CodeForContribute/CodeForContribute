@@ -18,7 +18,7 @@ I build low-latency, high-throughput backends, and lately the AI tooling that ru
 
 ### Featured work
 
-| | |
+| Project | What it is |
 | :-- | :-- |
 | [**notification-fanout**](https://github.com/CodeForContribute/notification-fanout) | Durable webhook fan-out with retries, dead-lettering and a per-attempt audit trail · Java 21, Spring Boot, Postgres, Redis Streams |
 | [**vriddhi**](https://github.com/CodeForContribute/vriddhi) | Portfolio optimisation for Indian investors using tensor networks (Matrix Product States) · Python, FastAPI, Postgres |
