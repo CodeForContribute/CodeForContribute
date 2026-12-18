@@ -35,8 +35,8 @@ better than I found them. If you maintain something in these areas, I'm happy to
 
 ### Open source
 
-- [**pingcap/tidb**](https://github.com/pingcap/tidb) — SQL parser PRs in review: [`CREATE VIEW IF NOT EXISTS`](https://github.com/pingcap/tidb/pull/74652), [`GROUP BY ROLLUP`](https://github.com/pingcap/tidb/pull/74835)
-- [**cline/cline**](https://github.com/cline/cline) — 2 merged PRs: [safer path containment](https://github.com/cline/cline/pull/9519), [commit messages from staged changes only](https://github.com/cline/cline/pull/9529)
+- [**pingcap/tidb**](https://github.com/pingcap/tidb) — working on SQL parser support: [`CREATE VIEW IF NOT EXISTS`](https://github.com/pingcap/tidb/pull/74652), [`GROUP BY ROLLUP`](https://github.com/pingcap/tidb/pull/74835)
+- [**cline/cline**](https://github.com/cline/cline) — contributed [safer path containment](https://github.com/cline/cline/pull/9519) and [commit messages from staged changes only](https://github.com/cline/cline/pull/9529)
 
 ### Stack
 
