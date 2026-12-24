@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="228" viewBox="0 0 360 228" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="14">
+<path d="M22.1 188v5" stroke="#9198a1"/>
+<text x="22.1" y="207" fill="#9198a1" font-size="12" text-anchor="middle">2019</text>
+<path d="M106.5 188v5" stroke="#9198a1"/>
+<text x="106.5" y="207" fill="#9198a1" font-size="12" text-anchor="middle">2021</text>
+<path d="M190.9 188v5" stroke="#9198a1"/>
+<text x="190.9" y="207" fill="#9198a1" font-size="12" text-anchor="middle">2023</text>
+<path d="M275.4 188v5" stroke="#9198a1"/>
+<text x="275.4" y="207" fill="#9198a1" font-size="12" text-anchor="middle">2025</text>
+<path d="M1 188H359" stroke="#3d444d"/>
+<text x="359.0" y="207" fill="#3fb950" font-size="12" font-weight="600" text-anchor="end">now</text>
+<rect x="342.2" y="24" width="16.8" height="10" rx="3" fill="#3fb950"/>
+<text x="0" y="17" fill="#f0f6fc"><tspan font-weight="600">Yahoo</tspan><tspan dx="8" fill="#9198a1">Calendar backend</tspan></text>
+<rect x="247.2" y="70" width="84.4" height="10" rx="3" fill="#323b47"/>
+<text x="0" y="63" fill="#f0f6fc"><tspan font-weight="600">Oracle</tspan><tspan dx="8" fill="#9198a1">Notification platform</tspan></text>
+<rect x="124.1" y="116" width="126.6" height="10" rx="3" fill="#323b47"/>
+<text x="0" y="109" fill="#f0f6fc"><tspan font-weight="600">PayPal</tspan><tspan dx="8" fill="#9198a1">Data lineage, SQL parser</tspan></text>
+<rect x="1.0" y="162" width="123.1" height="10" rx="3" fill="#323b47"/>
+<text x="0" y="155" fill="#f0f6fc"><tspan font-weight="600">Otis</tspan><tspan dx="8" fill="#9198a1">Live video, IoT pipelines</tspan></text>
+</svg>
