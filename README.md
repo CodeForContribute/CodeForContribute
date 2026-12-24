@@ -1,8 +1,8 @@
 # Hi, I'm Raushan 👋
 
-📍 **Bengaluru** | 🗄️ **Databases & distributed systems** | 🚀 **Ex-Oracle, PayPal**
+📍 **Bengaluru** | 🗄️ **Databases & distributed systems** | 🚀 **SSE at Yahoo**
 
-Now at **Yahoo**, working on the Calendar backend; contributing to **TiDB** in open source.
+Working on the Calendar backend; contributing to **TiDB** in open source.
 
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -34,6 +34,7 @@ Now at **Yahoo**, working on the Calendar backend; contributing to **TiDB** in o
 - 🔌 **[mcp-servers](https://github.com/CodeForContribute/mcp-servers)** - MCP servers for WhatsApp, Instagram and LinkedIn
 - 🌊 **[flowforge](https://github.com/CodeForContribute/flowforge)** - AI agents that take a task from ticket to pull request
 - 🔍 **[pr-review-agentic-workflow](https://github.com/CodeForContribute/pr-review-agentic-workflow)** - a team of agents that reviews your code
+- 🎛️ **[claude-dashboard](https://github.com/CodeForContribute/claude-dashboard)** - run several Claude Code agents from one terminal
 
 ### Backend & Data
 
