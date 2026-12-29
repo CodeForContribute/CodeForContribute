@@ -26,8 +26,8 @@ Building & contributing to **distributed backends**.
 
 ### Open Source Contributions
 
-- 🐯 **[TiDB](https://github.com/pingcap/tidb)** (40k+ stars) - SQL parser support for [CREATE VIEW IF NOT EXISTS](https://github.com/pingcap/tidb/pull/74652) and [GROUP BY ROLLUP](https://github.com/pingcap/tidb/pull/74835), in review
-- 🤖 **[Cline](https://github.com/cline/cline)** (72k+ stars) - merged fixes for [path checks](https://github.com/cline/cline/pull/9519) and [commit messages](https://github.com/cline/cline/pull/9529)
+- 🐯 **[TiDB](https://github.com/pingcap/tidb)** (40k+ stars)
+- 🤖 **[Cline](https://github.com/cline/cline)** (72k+ stars)
 
 ### AI Agents & Dev Tools
 
